@@ -1,5 +1,5 @@
 # 👋 Annyeonghaseyo! I'm **Unfair_Kor**
--# 안녕하세요! 저는 **Unfair_Kor**입니다.
+안녕하세요! 저는 **Unfair_Kor**입니다.
 ### Web & Game Developer
 - I'm based in Republic of Korea
 
