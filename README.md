@@ -16,7 +16,7 @@
 ## Socials
 
 <p align="left">
-  <a href="https://www.unfair-kor.own.page" target="_blank"><img src="https://img.shields.io/badge/AboutMe-121013?style=flat-square&logo=google-chrome&logoColor=white" alt="Website"></a>
+  <a href="https://unfair-kor.own.page" target="_blank"><img src="https://img.shields.io/badge/AboutMe-121013?style=flat-square&logo=google-chrome&logoColor=white" alt="Website"></a>
   <a href="https://github.com/unfair-kor" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://youtube.com/@unfair_kor" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
